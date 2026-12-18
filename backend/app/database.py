@@ -1,13 +1,11 @@
 import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
-# from dotenv import load_dotenv
+from dotenv import load_dotenv
 
-# load_dotenv()
+load_dotenv()
 
-# DATABASE_URL = os.getenv("DATABASE_URL")
-
-DATABASE_URL='postgresql://postgres:bcorji@localhost:5432/taskmanager'
+DATABASE_URL = os.getenv("DATABASE_URL")
 
 # print("Database URL:", DATABASE_URL)  # for debugging purposes
 if not DATABASE_URL:
